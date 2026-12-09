@@ -30,7 +30,7 @@ jobs:
         env:
           BASE_PATH: /pickle-pc/
           # 레포 설정 → Secrets and variables → Actions → Variables 에 GOOGLE_CLIENT_ID 를 넣는다(공개 값이라 비밀값이 아님).
-          VITE_GOOGLE_CLIENT_ID: ${{ vars.GOOGLE_CLIENT_ID }}
+          VITE_GOOGLE_CLIENT_ID: ${{ vars.GOOGLE_CLIENT_ID || '988582969035-pgau3ei6h5j6p34di101g8r82oij37gm.apps.googleusercontent.com' }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
